@@ -1,0 +1,49 @@
+{
+  "experiment": "Semantic Coverage Feedback Refinement",
+  "evaluation_examples": 499,
+  "important_note": "Human reference summaries were used only for offline evaluation and never during Extension 3 inference.",
+  "e2": {
+    "rouge1_f1": 0.379289722519249,
+    "rouge2_f1": 0.13747433017289798,
+    "rougeL_f1": 0.23555835732186378,
+    "rougeLsum_f1": 0.32940383740233026,
+    "rouge1_recall": 0.5028530173134177,
+    "rouge1_precision": 0.32518693268787024,
+    "sbert_reference": 0.7573468685150146,
+    "sbert_source": 0.8327760100364685,
+    "semantic_coverage": 0.7704907539576878,
+    "average_words": 75.64929859719439
+  },
+  "e3": {
+    "rouge1_f1": 0.37886501991700494,
+    "rouge2_f1": 0.13713310278882168,
+    "rougeL_f1": 0.23537930223981746,
+    "rougeLsum_f1": 0.3291030783389537,
+    "rouge1_recall": 0.5023977653150008,
+    "rouge1_precision": 0.3248424202437192,
+    "sbert_reference": 0.756914496421814,
+    "sbert_source": 0.8325581550598145,
+    "semantic_coverage": 0.7726673293306558,
+    "average_words": 75.69539078156312
+  },
+  "accepted_subset": {
+    "count": 7,
+    "coverage_before": 0.7043650793650794,
+    "coverage_after": 0.8595238095238095,
+    "rouge1_before": 0.403520097181083,
+    "rouge1_after": 0.37324486882111857,
+    "rouge1_recall_before": 0.5163868684594171,
+    "rouge1_recall_after": 0.48393390457228186,
+    "sbert_reference_before": 0.7303284406661987,
+    "sbert_reference_after": 0.699502170085907
+  },
+  "routing": {
+    "pass_unchanged": 89,
+    "partial_unchanged": 221,
+    "generation_attempts": 189,
+    "accepted": 7,
+    "rejected": 182,
+    "candidate_acceptance_rate": 0.037037037037037035,
+    "final_system_change_rate": 0.014028056112224449
+  }
+}
